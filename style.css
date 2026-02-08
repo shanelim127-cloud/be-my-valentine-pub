@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Comic Sans MS", "Arial", sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.valentine-img {
+  max-width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  position: relative;
+  height: 60px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background-color: #ff4d6d;
+  color: white;
+  margin-right: 20px;
+}
+
+#noBtn {
+  background-color: #ccc;
+  color: #333;
+  position: absolute;
+}
+
+#response {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #ff4d6d;
+}
